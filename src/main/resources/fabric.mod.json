@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "teamradar",
+  "version": "${version}",
+  "name": "TeamRadar",
+  "description": "Mod do oznaczania i widzenia graczy ze swojej drużyny",
+  "authors": [
+    "AI"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/teamradar/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.teamradar.TeamRadarMod"
+    ],
+    "client": [
+      "com.teamradar.client.TeamRadarClient"
+    ],
+    "modmenu": [
+      "com.teamradar.client.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "teamradar.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
